@@ -131,11 +131,11 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-21T15:08:11Z",
+            "last_commit": "2026-11-22T15:03:58Z",
             "open_issues": 404,
             "owner": "semantic-release",
             "repo": "semantic-release",
-            "stars": 24188,
+            "stars": 24191,
             "topics": [
               "automation",
               "changelog",
@@ -321,8 +321,8 @@
             "id": 48847600,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-19T05:11:12Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-22T20:35:08Z",
+            "open_issues": 2,
             "owner": "cookpete",
             "repo": "auto-changelog",
             "stars": 1405,
@@ -425,7 +425,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T20:56:37.732Z",
+    "last_updated": "2026-11-22T21:06:59.210Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of services, tools and standards about (open source) repository management.",
