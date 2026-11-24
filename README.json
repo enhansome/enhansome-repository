@@ -19,7 +19,7 @@
             "open_issues": 4,
             "owner": "draftdev",
             "repo": "startup-marketing-checklist",
-            "stars": 5681,
+            "stars": 5682,
             "topics": [
               "automation",
               "marketing",
@@ -80,7 +80,7 @@
             "open_issues": 262,
             "owner": "cla-assistant",
             "repo": "cla-assistant",
-            "stars": 1564,
+            "stars": 1563,
             "topics": [
               "angular",
               "cla",
@@ -131,11 +131,11 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T15:03:58Z",
+            "last_commit": "2026-11-23T23:31:05Z",
             "open_issues": 404,
             "owner": "semantic-release",
             "repo": "semantic-release",
-            "stars": 24191,
+            "stars": 24196,
             "topics": [
               "automation",
               "changelog",
@@ -321,11 +321,11 @@
             "id": 48847600,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T20:35:08Z",
+            "last_commit": "2026-11-23T22:38:32Z",
             "open_issues": 2,
             "owner": "cookpete",
             "repo": "auto-changelog",
-            "stars": 1405,
+            "stars": 1406,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -425,7 +425,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T21:06:59.210Z",
+    "last_updated": "2026-11-24T02:23:18.983Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of services, tools and standards about (open source) repository management.",
