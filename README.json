@@ -131,11 +131,11 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T23:31:05Z",
-            "open_issues": 404,
+            "last_commit": "2026-11-24T04:56:34Z",
+            "open_issues": 411,
             "owner": "semantic-release",
             "repo": "semantic-release",
-            "stars": 24196,
+            "stars": 24201,
             "topics": [
               "automation",
               "changelog",
@@ -186,8 +186,8 @@
             "id": 79733281,
             "language": "JavaScript",
             "license": "ISC",
-            "last_commit": "2026-11-21T10:25:24Z",
-            "open_issues": 90,
+            "last_commit": "2026-11-24T05:35:03Z",
+            "open_issues": 91,
             "owner": "repository-settings",
             "repo": "app",
             "stars": 1063,
@@ -272,7 +272,7 @@
             "open_issues": 129,
             "owner": "github-changelog-generator",
             "repo": "github-changelog-generator",
-            "stars": 7543,
+            "stars": 7542,
             "topics": [
               "changelog",
               "changelog-generator",
@@ -343,7 +343,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-16T15:01:42Z",
-            "open_issues": 70,
+            "open_issues": 71,
             "owner": "twisted",
             "repo": "towncrier",
             "stars": 932,
@@ -425,7 +425,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T02:23:18.983Z",
+    "last_updated": "2026-11-24T23:57:42.274Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of services, tools and standards about (open source) repository management.",
