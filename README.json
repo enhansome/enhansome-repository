@@ -19,7 +19,7 @@
             "open_issues": 4,
             "owner": "draftdev",
             "repo": "startup-marketing-checklist",
-            "stars": 5682,
+            "stars": 5681,
             "topics": [
               "automation",
               "marketing",
@@ -45,7 +45,7 @@
             "open_issues": 0,
             "owner": "mntnr",
             "repo": "awesome-contributing",
-            "stars": 300,
+            "stars": 299,
             "topics": [
               "awesome",
               "awesome-list",
@@ -131,7 +131,7 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T04:56:34Z",
+            "last_commit": "2026-11-25T22:42:53Z",
             "open_issues": 411,
             "owner": "semantic-release",
             "repo": "semantic-release",
@@ -186,7 +186,7 @@
             "id": 79733281,
             "language": "JavaScript",
             "license": "ISC",
-            "last_commit": "2026-11-24T05:35:03Z",
+            "last_commit": "2026-11-25T19:36:05Z",
             "open_issues": 91,
             "owner": "repository-settings",
             "repo": "app",
@@ -343,7 +343,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-16T15:01:42Z",
-            "open_issues": 71,
+            "open_issues": 72,
             "owner": "twisted",
             "repo": "towncrier",
             "stars": 932,
@@ -425,7 +425,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T23:57:42.274Z",
+    "last_updated": "2026-11-25T23:41:20.217Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of services, tools and standards about (open source) repository management.",

@@ -14,10 +14,10 @@ management, and open source communities.
 
 Guides to build and promote awesome open source projects.
 
-* [The Side Project Marketing Checklist](https://github.com/portable-cto/side-project-marketing) ⭐ 5,682 | 🐛 4 | 📅 2021-11-08 –
+* [The Side Project Marketing Checklist](https://github.com/portable-cto/side-project-marketing) ⭐ 5,681 | 🐛 4 | 📅 2021-11-08 –
   Comprehensive, chronologically ordered list of marketing tactics and ideas
   that you can try with your next side project.
-* [Awesome-Contributing](https://github.com/mntnr/awesome-contributing) ⭐ 300 | 🐛 0 | 📅 2025-02-18 –
+* [Awesome-Contributing](https://github.com/mntnr/awesome-contributing) ⭐ 299 | 🐛 0 | 📅 2025-02-18 –
   Awesome contributing guides for open source development.
 * [GitHub's "Tools for Open Source" Collection](https://github.com/collections/tools-for-open-source) –
   Software to make running your open source project a little bit easier.
@@ -41,11 +41,11 @@ Services and documentation for authors, contributors, maintainers and sustainers
 
 Improve a repository, its management and its contributions from the community.
 
-* [Semantic-Release](https://github.com/semantic-release/semantic-release) ⭐ 24,201 | 🐛 411 | 🌐 JavaScript | 📅 2026-11-24 –
+* [Semantic-Release](https://github.com/semantic-release/semantic-release) ⭐ 24,201 | 🐛 411 | 🌐 JavaScript | 📅 2026-11-25 –
   Fully automated package publishing.
 * [Flint](https://github.com/pengwynn/flint) ⭐ 1,184 | 🐛 5 | 🌐 Go | 📅 2021-02-28 –
   Check your project for common sources of contributor friction.
-* [GitHub Settings](https://github.com/probot/settings) ⭐ 1,063 | 🐛 91 | 🌐 JavaScript | 📅 2026-11-24 –
+* [GitHub Settings](https://github.com/probot/settings) ⭐ 1,063 | 🐛 91 | 🌐 JavaScript | 📅 2026-11-25 –
   Sync repository settings defined in `.github/settings.yml` to GitHub,
   enabling Pull Requests for repository settings.
 * [Repo Linter](https://github.com/todogroup/repolinter) ⚠️ Archived –
@@ -66,7 +66,7 @@ Auto-generate or get help to choose or improve files or file contents.
   Generate table of contents for markdown files inside local git repository.
 * [Auto-Changelog](https://github.com/CookPete/auto-changelog) ⭐ 1,406 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-23 –
   Command line tool for generating a changelog from git tags and commit history.
-* [Towncrier](https://github.com/hawkowl/towncrier) ⭐ 932 | 🐛 71 | 🌐 Python | 📅 2026-11-16 –
+* [Towncrier](https://github.com/hawkowl/towncrier) ⭐ 932 | 🐛 72 | 🌐 Python | 📅 2026-11-16 –
   Building newsfiles for your project.
 * [Weallbehave](https://github.com/WeAllJS/weallbehave) ⭐ 221 | 🐛 2 | 🌐 JavaScript | 📅 2020-09-27 –
   Command-line tool for automatically generating and updating the
@@ -97,4 +97,4 @@ and related or neighboring rights to this work. See [LICENSE](LICENSE).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._
