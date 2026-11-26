@@ -77,7 +77,7 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-05T14:17:07Z",
-            "open_issues": 262,
+            "open_issues": 238,
             "owner": "cla-assistant",
             "repo": "cla-assistant",
             "stars": 1563,
@@ -131,8 +131,8 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T22:42:53Z",
-            "open_issues": 411,
+            "last_commit": "2026-11-26T14:57:38Z",
+            "open_issues": 412,
             "owner": "semantic-release",
             "repo": "semantic-release",
             "stars": 24201,
@@ -169,7 +169,7 @@
             "open_issues": 5,
             "owner": "pengwynn",
             "repo": "flint",
-            "stars": 1184,
+            "stars": 1183,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -190,7 +190,7 @@
             "open_issues": 91,
             "owner": "repository-settings",
             "repo": "app",
-            "stars": 1063,
+            "stars": 1062,
             "topics": [
               "github-app",
               "probot-app"
@@ -272,7 +272,7 @@
             "open_issues": 129,
             "owner": "github-changelog-generator",
             "repo": "github-changelog-generator",
-            "stars": 7542,
+            "stars": 7541,
             "topics": [
               "changelog",
               "changelog-generator",
@@ -343,7 +343,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-16T15:01:42Z",
-            "open_issues": 72,
+            "open_issues": 71,
             "owner": "twisted",
             "repo": "towncrier",
             "stars": 932,
@@ -373,7 +373,7 @@
             "open_issues": 2,
             "owner": "WeAllJS",
             "repo": "weallbehave",
-            "stars": 221,
+            "stars": 220,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -394,7 +394,7 @@
             "open_issues": 15,
             "owner": "WeAllJS",
             "repo": "weallcontribute",
-            "stars": 187,
+            "stars": 186,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -425,7 +425,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T23:41:20.217Z",
+    "last_updated": "2026-11-26T23:54:39.957Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of services, tools and standards about (open source) repository management.",
