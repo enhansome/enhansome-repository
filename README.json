@@ -19,7 +19,7 @@
             "open_issues": 4,
             "owner": "draftdev",
             "repo": "startup-marketing-checklist",
-            "stars": 5684,
+            "stars": 5685,
             "topics": [
               "automation",
               "marketing",
@@ -80,7 +80,7 @@
             "open_issues": 237,
             "owner": "cla-assistant",
             "repo": "cla-assistant",
-            "stars": 1563,
+            "stars": 1566,
             "topics": [
               "angular",
               "cla",
@@ -131,11 +131,11 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T02:58:25Z",
+            "last_commit": "2026-12-01T02:40:05Z",
             "open_issues": 412,
             "owner": "semantic-release",
             "repo": "semantic-release",
-            "stars": 24206,
+            "stars": 24214,
             "topics": [
               "automation",
               "changelog",
@@ -169,7 +169,7 @@
             "open_issues": 5,
             "owner": "pengwynn",
             "repo": "flint",
-            "stars": 1183,
+            "stars": 1184,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -186,11 +186,11 @@
             "id": 79733281,
             "language": "JavaScript",
             "license": "ISC",
-            "last_commit": "2026-11-29T05:35:03Z",
-            "open_issues": 91,
+            "last_commit": "2026-12-01T01:00:01Z",
+            "open_issues": 92,
             "owner": "repository-settings",
             "repo": "app",
-            "stars": 1062,
+            "stars": 1063,
             "topics": [
               "github-app",
               "probot-app"
@@ -272,7 +272,7 @@
             "open_issues": 129,
             "owner": "github-changelog-generator",
             "repo": "github-changelog-generator",
-            "stars": 7540,
+            "stars": 7541,
             "topics": [
               "changelog",
               "changelog-generator",
@@ -300,11 +300,11 @@
             "id": 4459367,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-19T14:26:38Z",
+            "last_commit": "2026-12-01T01:56:24Z",
             "open_issues": 29,
             "owner": "thlorenz",
             "repo": "doctoc",
-            "stars": 4475,
+            "stars": 4476,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -346,7 +346,7 @@
             "open_issues": 71,
             "owner": "twisted",
             "repo": "towncrier",
-            "stars": 934,
+            "stars": 935,
             "topics": [
               "newsfile",
               "project-management",
@@ -373,7 +373,7 @@
             "open_issues": 2,
             "owner": "WeAllJS",
             "repo": "weallbehave",
-            "stars": 220,
+            "stars": 221,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -394,7 +394,7 @@
             "open_issues": 15,
             "owner": "WeAllJS",
             "repo": "weallcontribute",
-            "stars": 186,
+            "stars": 187,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -425,7 +425,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:11:27.583Z",
+    "last_updated": "2026-12-01T05:54:41.159Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of services, tools and standards about (open source) repository management.",
