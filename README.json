@@ -131,11 +131,11 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T02:40:05Z",
-            "open_issues": 412,
+            "last_commit": "2026-12-02T01:05:34Z",
+            "open_issues": 413,
             "owner": "semantic-release",
             "repo": "semantic-release",
-            "stars": 24214,
+            "stars": 24218,
             "topics": [
               "automation",
               "changelog",
@@ -169,7 +169,7 @@
             "open_issues": 5,
             "owner": "pengwynn",
             "repo": "flint",
-            "stars": 1184,
+            "stars": 1185,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -186,7 +186,7 @@
             "id": 79733281,
             "language": "JavaScript",
             "license": "ISC",
-            "last_commit": "2026-12-01T01:00:01Z",
+            "last_commit": "2026-12-02T07:02:22Z",
             "open_issues": 92,
             "owner": "repository-settings",
             "repo": "app",
@@ -301,10 +301,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-12-01T01:56:24Z",
-            "open_issues": 29,
+            "open_issues": 28,
             "owner": "thlorenz",
             "repo": "doctoc",
-            "stars": 4476,
+            "stars": 4477,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:15.726Z"
@@ -425,7 +425,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:54:41.159Z",
+    "last_updated": "2026-12-02T13:09:01.029Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of services, tools and standards about (open source) repository management.",

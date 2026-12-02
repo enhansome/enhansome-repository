@@ -41,11 +41,11 @@ Services and documentation for authors, contributors, maintainers and sustainers
 
 Improve a repository, its management and its contributions from the community.
 
-* [Semantic-Release](https://github.com/semantic-release/semantic-release) ⭐ 24,214 | 🐛 412 | 🌐 JavaScript | 📅 2026-12-01 –
+* [Semantic-Release](https://github.com/semantic-release/semantic-release) ⭐ 24,218 | 🐛 413 | 🌐 JavaScript | 📅 2026-12-02 –
   Fully automated package publishing.
-* [Flint](https://github.com/pengwynn/flint) ⭐ 1,184 | 🐛 5 | 🌐 Go | 📅 2021-02-28 –
+* [Flint](https://github.com/pengwynn/flint) ⭐ 1,185 | 🐛 5 | 🌐 Go | 📅 2021-02-28 –
   Check your project for common sources of contributor friction.
-* [GitHub Settings](https://github.com/probot/settings) ⭐ 1,063 | 🐛 92 | 🌐 JavaScript | 📅 2026-12-01 –
+* [GitHub Settings](https://github.com/probot/settings) ⭐ 1,063 | 🐛 92 | 🌐 JavaScript | 📅 2026-12-02 –
   Sync repository settings defined in `.github/settings.yml` to GitHub,
   enabling Pull Requests for repository settings.
 * [Repo Linter](https://github.com/todogroup/repolinter) ⚠️ Archived –
@@ -62,7 +62,7 @@ Auto-generate or get help to choose or improve files or file contents.
 
 * [GitHub Changelog Generator](https://github.com/github-changelog-generator/github-changelog-generator) ⭐ 7,541 | 🐛 129 | 🌐 Ruby | 📅 2026-03-18 –
   Automatically generate change log from your tags, issues, labels and pull requests on GitHub.
-* [DocToc](https://github.com/thlorenz/doctoc) ⭐ 4,476 | 🐛 29 | 🌐 JavaScript | 📅 2026-12-01 –
+* [DocToc](https://github.com/thlorenz/doctoc) ⭐ 4,477 | 🐛 28 | 🌐 JavaScript | 📅 2026-12-01 –
   Generate table of contents for markdown files inside local git repository.
 * [Auto-Changelog](https://github.com/CookPete/auto-changelog) ⭐ 1,407 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-23 –
   Command line tool for generating a changelog from git tags and commit history.
@@ -97,4 +97,4 @@ and related or neighboring rights to this work. See [LICENSE](LICENSE).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
